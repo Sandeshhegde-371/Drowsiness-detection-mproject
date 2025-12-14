@@ -1,0 +1,33 @@
+# Core
+numpy>=1.20
+opencv-python>=4.7.0
+matplotlib>=3.5
+Pillow>=9.0
+PyYAML>=5.4
+scipy>=1.7
+tqdm>=4.64
+pandas>=1.3
+seaborn>=0.11
+
+# PyTorch (CPU) – adjust version if you have GPU
+torch>=2.0.0
+torchvision>=0.15.0
+
+# YOLOv5 dependencies
+gitpython>=3.1.0
+psutil
+thop>=0.1.1
+
+# GUI
+PySide6>=6.5
+
+# Face landmarks & posture (MediaPipe Face Mesh)
+mediapipe>=0.10.0
+
+# Drowsiness code utilities
+imutils>=0.5.4
+playsound>=1.3.0
+
+# Optional: if you log to TensorBoard during training
+tensorboard>=2.4.1
+
